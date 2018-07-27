@@ -1,15 +1,15 @@
-Está guía te ayudará a ensamblar to kit EL LAB: Explorer - Basics y a explorar diversos conceptos de electrónica. Esperamos que te diviertas.
+Está guía te ayudará a ensamblar to kit **EL LAB: Explorer - Basics** y a explorar diversos conceptos de electrónica. Esperamos que te diviertas.
 
 # Introducción
-### [01. La serie EL LAB: Explorer](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/01.-La-serie-EL-LAB:-Explorer)
+### [La serie EL LAB: Explorer](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/01.-La-serie-EL-LAB:-Explorer)
 
-### [02. EL LAB: Explorer Basics](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/02.-EL-LAB:-Explorer-Basics)
+### [EL LAB: Explorer Basics](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/02.-EL-LAB:-Explorer-Basics)
 * ¿Qué es la tarjeta EL LAB: Explorer - Basics?
 * ¿Qué voy aprender?
 * ¿Qué necesito para empezar?
 
-# Conociendo de Electrónica
-### [03. Primeros conceptos](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/03.-Primeros-conceptos)
+# Conociendo de electrónica
+### [Primeros conceptos](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/03.-Primeros-conceptos)
 * Conceptos eléctricos
   * Tensión eléctrica
   * Corriente eléctrica
@@ -26,7 +26,7 @@ Está guía te ayudará a ensamblar to kit EL LAB: Explorer - Basics y a explora
   * Ley de tensión de Kirchhoff
   * Ley de corriente de Kirchhoff
 
-### [04. Antes de la práctica](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/04.-Antes-de-la-pr%C3%A1ctica)
+### [Antes de la práctica](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/04.-Antes-de-la-pr%C3%A1ctica)
 * Componentes electrónicos
   * Batería
   * Resistencia
@@ -39,6 +39,7 @@ Está guía te ayudará a ensamblar to kit EL LAB: Explorer - Basics y a explora
   * Cautín
   * Multímetro
 
+# El primer proyecto
 ### [05. Hora de ensamblar](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/05.-Hora-de-ensamblar)
 * Prepara tú estación de trabajo
 * ¿Cómo iniciar?
@@ -49,6 +50,7 @@ Está guía te ayudará a ensamblar to kit EL LAB: Explorer - Basics y a explora
   * Soldando el soporte para las baterías AA
 * ¡La tarjeta está lista!
 
+# Explorando más
 ### [06. Comprobando lo que sabemos](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/06.-Comprobando-lo-que-sabemos)
 * Conociendo la tarjeta
 * Primer uso
