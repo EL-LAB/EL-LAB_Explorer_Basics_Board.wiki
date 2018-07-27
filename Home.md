@@ -1,4 +1,4 @@
-Está guía te ayudará a ensamblar to kit **EL LAB: Explorer - Basics** y a explorar diversos conceptos de electrónica. Esperamos que te diviertas.
+Está guía te ayudará a ensamblar el kit **EL LAB: Explorer - Basics** y a explorar diversos conceptos de electrónica. Esperamos que te diviertas.
 
 # Introducción
 ### [La serie EL LAB: Explorer](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/01.-La-serie-EL-LAB:-Explorer)
