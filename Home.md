@@ -40,7 +40,7 @@ Está guía te ayudará a ensamblar to kit **EL LAB: Explorer - Basics** y a exp
   * Multímetro
 
 # El primer proyecto
-### [05. Hora de ensamblar](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/05.-Hora-de-ensamblar)
+### [Hora de ensamblar](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/05.-Hora-de-ensamblar)
 * Prepara tú estación de trabajo
 * ¿Cómo iniciar?
   * Soldando las resistencias
@@ -51,7 +51,7 @@ Está guía te ayudará a ensamblar to kit **EL LAB: Explorer - Basics** y a exp
 * ¡La tarjeta está lista!
 
 # Explorando más
-### [06. Comprobando lo que sabemos](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/06.-Comprobando-lo-que-sabemos)
+### [Comprobando lo que sabemos](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/06.-Comprobando-lo-que-sabemos)
 * Conociendo la tarjeta
 * Primer uso
 * Comprobando la Ley de Ohm
@@ -59,4 +59,4 @@ Está guía te ayudará a ensamblar to kit **EL LAB: Explorer - Basics** y a exp
 * Comprobando la Ley de Corriente de Kirchhoff
 * ¿Cuánta potencia consume el circuito?
 
-### [07. ¿Ahora que sigue?](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/07.-%C2%BFAhora-que-sigue%3F)
+### [¿Ahora que sigue?](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/07.-%C2%BFAhora-que-sigue%3F)
