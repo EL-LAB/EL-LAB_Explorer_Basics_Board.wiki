@@ -41,7 +41,7 @@ Está guía te ayudará a ensamblar el kit **EL LAB: Explorer - Basics** y a exp
 
 # El primer proyecto
 ### [Hora de ensamblar](https://github.com/EL-LAB/EL-LAB_Explorer_Basics_Board/wiki/05.-Hora-de-ensamblar)
-* Prepara tú estación de trabajo
+* Prepara tu estación de trabajo
 * ¿Cómo iniciar?
   * Soldando las resistencias
   * Soldando las cabeceras
